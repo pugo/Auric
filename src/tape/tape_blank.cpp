@@ -20,12 +20,6 @@
 #include "tape_blank.hpp"
 
 
-TapeBlank::TapeBlank()
-{}
-
-TapeBlank::~TapeBlank()
-{}
-
 void TapeBlank::reset()
 {}
 
