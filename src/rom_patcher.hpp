@@ -20,7 +20,15 @@
 
 #include "memory.hpp"
 
-struct RomPatch {
+/**
+ * Patch information for a specific Oric ROM.
+ *
+ * The patch information is primarily a set of memory addresses to ROM routines.
+ * When the memory handler detects access to a specific ROM routine it will
+ * circumvent the ROM routine and perform a much faster native code operation.
+ */
+struct RomPatch
+{
     const char* name;
     const char* sha1;
     uint16_t get_sync_pc;

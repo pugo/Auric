@@ -51,10 +51,12 @@ void DebuggerWindow::submit_command()
     if (!input.empty() && (command_history.empty() || command_history.back() != input)) {
         constexpr size_t max_history_size = 64;
         command_history.push_back(input);
+
         if (command_history.size() > max_history_size) {
             command_history.erase(command_history.begin());
         }
     }
+
     history_draft.clear();
     history_position = -1;
 

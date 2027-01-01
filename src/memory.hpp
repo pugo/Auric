@@ -23,9 +23,7 @@
 #include <string>
 #include <vector>
 
-
 class Snapshot;
-
 
 class Memory
 {
@@ -89,11 +87,10 @@ public:
     uint8_t* mem;
 
 protected:
-    uint32_t size;
+    const uint32_t size;
     uint32_t mempos;
     std::vector<uint8_t> memory;
 };
-
 
 
 #endif // MEMORY_H

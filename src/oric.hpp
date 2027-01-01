@@ -91,6 +91,11 @@ public:
      */
     void handle_sigint();
 
+    /**
+     * Submit a debugger command to the debugger controller.
+     * @param command_line Command line to submit
+     * @return result
+     */
     DebuggerController::Result submit_debugger_command(const std::string& command_line);
 
 protected:

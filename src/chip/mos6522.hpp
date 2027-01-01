@@ -26,6 +26,13 @@ class Machine;
 class Memory;
 class Snapshot;
 
+// The 6522 has provision for two eight-bits IO ports (A and B) plus control
+// lines (CA1, CA2, CB1, CB2), interfacing with the other components.
+//
+// Port A is used as a secondary bus : PA0 - PA7 lines connect both to the AY (sound)
+// data bus and to the printer port. AY selection is done thanks to CA2 and CB2 lines.
+//
+// Port B provides many connections to the keyboard, tape, and printer port.
 
 class MOS6522
 {

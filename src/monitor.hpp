@@ -92,5 +92,4 @@ private:
     std::map<uint8_t, Opcode> opcodes;
 };
 
-
 #endif // MONITOR_H

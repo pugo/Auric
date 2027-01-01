@@ -34,12 +34,22 @@ public:
     StatusBar(uint16_t width, uint16_t height);
     ~StatusBar();
 
+    /**
+     * Set status bar size.
+     * @param width status bar width
+     * @param height status bar height
+     */
     void set_size(uint16_t width, uint16_t height)
     {
         this->width = width;
         this->height = height;
     }
 
+    /**
+     * Set status bar position.
+     * @param x status bar X position
+     * @param y status bar Y position
+     */
     void set_position(uint16_t x, uint16_t y)
     {
         this->x = x;
